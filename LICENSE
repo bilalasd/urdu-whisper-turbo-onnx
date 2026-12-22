@@ -1,0 +1,6 @@
+This repository and its release files are licensed under the
+Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Original model: umairmukati/urdu-whisper-turbo (CC BY-SA 4.0), based on OpenAI Whisper.
+Changes: converted to ONNX and quantized to int8.
